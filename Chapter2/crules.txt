@@ -1,0 +1,22 @@
+1. #include adds libraries. stdio.h is the C standard library. The usage is "#include <--library name-->".
+2. #define is macro. Both #include and #define do not need semicolon. We use "#define --identifier-- (what identifier represents)".
+3. Comments use /** and **/. These should be ideally used for documentation. DO NOT NEST THEM IN EACH OTHER.
+4. int main() is the main function that is run. You should ideally either return 0 or exit(0).
+5. All functions are defined as --type-- --function name-- (--parameters (can be multiple)--){ function implementation and return... }.
+6. Declaratives (variable names and types) MUST come before statements. Both require semicolons.
+7. C Standard Types are int, float, short, long, char, double, ...
+8. To declare, we simply do --type-- --variable name--. Multiple declarations can come before a semicolon, separated by commas.
+9. Blank lines between lines are acceptable. They are recommended between declaration lines and statement lines.
+10. Setting a variable to something is allowed during declaratives, but they can be done also as statements.
+11. Variable names must start with a letter or underscore, and every character must be a letters, digits, and underscores.
+12. Int are defined just as normal, but you must include "f" after a float, or else it will be interpreted as double.
+13. printf and scanf has one string parameters, and any number of variable parameters. The first parameter is the string, with fixed text and variable text.
+14. Variable text must be stored like %d for int, %f for floats, %c for char. For %f, changing it to %.--decimal approximation--f for printf to print up to decimal places
+15. For scanf, variables are called in using &--variable--. This is the reference.
+16. For printf, just use variables themselves for the parameters after the first.
+17. The % and the variables must come in order, and there must be the exact same number of them.
+18. In a string, \n represents newline. \t represents tab. \b represents backspace.
+19. Each token is usually an identifiers, literals, punctuations, or operators (+, -, *, /, =). The amount of spaces between tokens do not matter, and newlines do not matter also. A semicolon is a token.
+20. On the other hand, writing anything else within a string literal, inside a variable names, or inside a token in general will completely change the code, and is generally avoided.
+21. +, -, *, / are all permissible operation from variable to a new variable, or for direct referencing. / involves truncation for integers, and works "normally" for floats.
+
